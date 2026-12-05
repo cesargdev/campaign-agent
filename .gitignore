@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+venv/
+
+# Local configuration. Docker Compose reads .env from the project directory
+# automatically, so anything in it reaches the containers.
+.env
+.env.*
+!.env.example
+
+# Generated data. The seed is deterministic, so anything it writes can be
+# rebuilt with `make seed` and does not belong in the repo.
+data/generated/
+
+# Embedding model weights downloaded by fastembed on first run
+.cache/
+
+# Logs
+*.log
+
+# Tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Agent tooling
+.claude/
