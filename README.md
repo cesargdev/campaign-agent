@@ -25,11 +25,11 @@ The specs for each stage live in GitHub issues, and each stage is meant to be co
 
 ## Roadmap
 
-1. Multi-agent workflow: LangGraph orchestrator, specialist agents, Postgres and pgvector
-2. Concrete guardrails: read-only database role, text-to-SQL safety, budget caps, step limits, PII handling
-3. An MCP server with OAuth: authorization code with PKCE, client credentials, API keys, scopes
-4. Event-driven and resilient: event-triggered workers, 429 handling, circuit breaker, idempotency, caching
-5. Sandboxing and evals: a sandboxed analyst agent and an eval suite running in CI
+1. [Multi-agent workflow](https://github.com/cesargdev/campaign-agent/issues/1): LangGraph orchestrator, specialist agents, Postgres and pgvector
+2. [Concrete guardrails](https://github.com/cesargdev/campaign-agent/issues/2): read-only database role, text-to-SQL safety, budget caps, step limits, PII handling
+3. [An MCP server with OAuth](https://github.com/cesargdev/campaign-agent/issues/3): authorization code with PKCE, client credentials, API keys, scopes
+4. [Event-driven and resilient](https://github.com/cesargdev/campaign-agent/issues/4): event-triggered workers, 429 handling, circuit breaker, idempotency, caching
+5. [Sandboxing and evals](https://github.com/cesargdev/campaign-agent/issues/5): a sandboxed analyst agent and an eval suite running in CI
 
 ## License
 
