@@ -37,9 +37,11 @@ You need [uv](https://docs.astral.sh/uv/) and Docker.
 
 ```sh
 make install   # install Python and the locked dependencies
-make up        # create .env from .env.example if missing, start Postgres
-make check     # lint, type check and test
+make up        # create .env from .env.example if missing, start Postgres, run migrations
+make check     # lint, type check and test (needs Postgres running)
 make down      # stop Postgres
+
+make migration m="Describe the change"   # generate a migration after editing db/schema.py
 ```
 
 ## License
