@@ -31,6 +31,17 @@ The specs for each stage live in GitHub issues, and each stage is meant to be co
 4. [Event-driven and resilient](https://github.com/cesargdev/campaign-agent/issues/4): event-triggered workers, 429 handling, circuit breaker, idempotency, caching
 5. [Sandboxing and evals](https://github.com/cesargdev/campaign-agent/issues/5): a sandboxed analyst agent and an eval suite running in CI
 
+## Running locally
+
+You need [uv](https://docs.astral.sh/uv/) and Docker.
+
+```sh
+make install   # install Python and the locked dependencies
+make up        # create .env from .env.example if missing, start Postgres
+make check     # lint, type check and test
+make down      # stop Postgres
+```
+
 ## License
 
 MIT
