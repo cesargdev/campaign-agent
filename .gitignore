@@ -41,3 +41,6 @@ htmlcov/
 
 # Agent tooling
 .claude/
+
+# Personal study notes, one file per build step
+notes/
