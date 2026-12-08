@@ -11,7 +11,7 @@ Each stage's spec lives in a GitHub issue (Stage 1 is #1, later stages are #2-#5
 - Then show me the plan for the step (files, what each does) and wait for my OK before writing.
 - Keep diffs small. After each meaningful piece, explain what you wrote and why, and point out the one or two lines that matter most.
 - When there's a real design choice, give me your recommendation and the trade-off in a sentence or two. Don't list every option.
-- At the end of the step, give me 3 short questions to check that I understood it, and a 3-5 line summary I can keep as notes.
+- At the end of the step, give me 3 short questions on the concepts explained at the start of the step (not build details), and a 3-5 line summary I can keep as notes.
 - Save each step's explanations (concepts, plan, design choices, what we built, the check questions and the summary) to `notes/stage-<n>/<step>-<name>.md`, for interview review later. `notes/` is git-ignored.
 - I can get overwhelmed, so prefer fewer, deeper explanations over long walls of text.
 
